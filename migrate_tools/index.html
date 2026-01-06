@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="./scripts/config.js"></script>
+  <title>Lov Migrate</title>
+</head>
+<body>
+  <style>
+    .container {
+      display: flex;
+      justify-content: space-between;
+    }
+    .left {
+      width: 30%;
+    }
+    .right {
+      width: 50%;
+    }
+    input {
+      padding: 0.35rem;
+    }
+  </style>
+  <div id="app">
+    <h2 style="text-align: center;">Migrate Lov from uat to prod</h2>
+    <a href="./lovView.html">Go to copy the lov view</a>
+    <div class="container">
+      <div class="left">
+        <h3 style="text-align: center;">UAT</h3>
+        <div style="text-align: center;"><input type="text" id="uat-input" placeholder="search lov code"></div>
+        <ul id="left-list"></ul>
+      </div>
+      <div class="right">
+        <h3 style="text-align: center;">PROD</h3>
+        <ul id="right-list" style="margin-top: 3.5rem;"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="./scripts/lov.js"></script>
+  
+</body>
+</html>
